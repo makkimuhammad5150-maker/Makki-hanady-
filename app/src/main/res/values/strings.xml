@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Aura Atelier</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_brands">Ateliers</string>
+    <string name="nav_saved">Moodboard</string>
+    <string name="nav_admin">Studio</string>
+    <string name="search_placeholder">Search looks, designers, drops…</string>
+    <string name="filter_all">All Looks</string>
+    <string name="filter_on_sale">Flash Sale</string>
+    <string name="visitor_badge">Visitor Showcase • Read-Only</string>
+    <string name="admin_unlocked_badge">Owner Studio Unlocked</string>
+    <string name="admin_lock_button">Lock Studio</string>
+    <string name="claim_admin_title">Claim Owner Access</string>
+    <string name="claim_admin_subtitle">Set a private password so only you can edit products, sales, categories, brands, and themes.</string>
+    <string name="login_admin_title">Owner Studio Access</string>
+    <string name="login_admin_subtitle">Visitors browse read-only. Enter your private owner password to customize this showcase.</string>
+    <string name="empty_saved_title">Your Moodboard Awaits</string>
+    <string name="empty_saved_subtitle">Tap the heart on any look, heel, jewel, or beauty drop to curate your personal aesthetic board.</string>
+    <string name="empty_catalog_title">No Pieces Match</string>
+    <string name="empty_catalog_subtitle">Try clearing a filter or exploring another designer collection.</string>
+    <string name="cd_app_logo">Brand logo</string>
+    <string name="cd_admin_lock">Owner studio access</string>
+    <string name="cd_save_pin">Save to moodboard</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_add_item">Add new item</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_delete_item">Delete item</string>
+</resources>
